@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CetakPesan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="login" hidden>
+    <form id="formLogin" class="kartu" novalidate>
+      <h1>CetakPesan</h1>
+      <p class="redup">Pemesanan jasa percetakan dengan kendali versi desain</p>
+      <label>Username<input name="username" autocomplete="username"></label>
+      <label>Kata sandi<input name="password" type="password" autocomplete="current-password"></label>
+      <p class="galat" role="alert"></p>
+      <button>Masuk</button>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <header>
+      <strong>CetakPesan</strong>
+      <span id="siapa"></span>
+      <button id="keluar" class="sekunder">Logout</button>
+    </header>
+    <nav id="menu"></nav>
+    <main id="isi"></main>
+  </div>
+
+  <dialog id="dialog">
+    <form id="formDialog" novalidate>
+      <h2></h2>
+      <div class="kolom"></div>
+      <p class="galat" role="alert"></p>
+      <div class="aksi">
+        <button type="button" class="sekunder" id="batal">Batal</button>
+        <button id="ok">Simpan</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="notif" role="status"></div>
+  <footer>Najib Rabbani Syarif · 240104040058 · TI24B</footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

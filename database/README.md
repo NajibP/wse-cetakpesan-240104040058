@@ -1,0 +1,3 @@
+- `schema.sql`: skema tabel, dijalankan otomatis oleh backend.
+- `seed.js`: data simulasi.
+- Mengembalikan kondisi awal: matikan server, lalu `cd backend` dan `npm run reset`.

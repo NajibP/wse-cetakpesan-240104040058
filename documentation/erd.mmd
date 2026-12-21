@@ -1,0 +1,44 @@
+erDiagram
+  users ||--o{ spesifikasi : memesan
+  spesifikasi ||--o{ desain : memiliki_versi
+  desain ||--o{ persetujuan : diperiksa
+  users ||--o{ persetujuan : memutuskan
+  spesifikasi ||--o| produksi : diproduksi
+  desain ||--o| produksi : versi_final
+  produksi ||--o| serah_terima : diserahkan
+  spesifikasi ||--o{ riwayat : dicatat
+  users ||--o{ riwayat : melakukan
+  users { int id PK
+    text username UK
+    text password_hash
+    text peran }
+  spesifikasi { int id PK
+    int pelanggan_id FK
+    text judul
+    text produk
+    text ukuran
+    text bahan
+    int jumlah
+    int diarsipkan }
+  desain { int id PK
+    int spesifikasi_id FK
+    int versi
+    text nama_file
+    text status }
+  persetujuan { int id PK
+    int desain_id FK
+    int user_id FK
+    text keputusan }
+  produksi { int id PK
+    int spesifikasi_id FK
+    int desain_id FK
+    text status }
+  serah_terima { int id PK
+    int produksi_id FK
+    text penerima }
+  riwayat { int id PK
+    int spesifikasi_id FK
+    int user_id FK
+    text aksi }
+  token_dicabut { text jti PK
+    int exp }

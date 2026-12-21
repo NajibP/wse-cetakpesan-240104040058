@@ -1,0 +1,7 @@
+flowchart LR
+  U[Pelanggan / Operator] --> F[Frontend\nHTML CSS JavaScript]
+  F -- "Fetch API, JSON, Bearer JWT" --> R[Rute Express]
+  R --> M[Middleware\nautentikasi, peran, validasi]
+  M --> L[Logika bisnis\nservices]
+  L --> D[Akses data\nmodels]
+  D --> DB[(SQLite)]
